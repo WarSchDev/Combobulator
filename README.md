@@ -10,7 +10,7 @@ This project is dual-licensed:
   (`SPDX-License-Identifier: CERN-OHL-S-2.0`). Anyone, including hobbyists and
   companies, may use it at no charge under the terms of that license.
 - **Commercial:** if you want to use this design without the sharing requirements
-  of CERN-OHL-S, commercial licenses are available. Contact: YOUR-CONTACT
+  of CERN-OHL-S, commercial licenses are available. Contact: warren@beanalley.com
 
 **Contributions:** because this project is dual-licensed, outside contributions
 can only be merged after the contributor agrees in writing to let me license
